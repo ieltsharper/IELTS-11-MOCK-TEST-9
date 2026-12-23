@@ -1,0 +1,488 @@
+{
+ "passages": [
+  {
+   "n": 1,
+   "title": "Alfred Nobel",
+   "sub": "The man behind the Nobel Prize",
+   "paras": [
+    {
+     "l": "",
+     "t": "Since 1901, the Nobel Prize has been honoring men and women from all corners of the globe for outstanding achievements in physics, chemistry, medicine, literature, and for work in peace. The foundations for the prize were laid in 1895 when Alfred Nobel wrote his last will, leaving much of his wealth to the establishment of the Nobel Prize."
+    },
+    {
+     "l": "",
+     "t": "Alfred Nobel was born in Stockholm on October 21, 1833. His father Immanuel Nobel was an engineer and inventor who built bridges and buildings in Stockholm. In connection with his construction work Immanuel Nobel also experimented with different techniques for blasting rocks. Successful in his industrial and business ventures, Immanuel Nobel was able, in 1842, to bring his family to St. Petersburg. There, his sons were given a first class education by private teachers. The training included natural sciences, languages and literature. By the age of 17 Alfred Nobel was fluent in Swedish, Russian, French, English and German. His primary interests were in English literature and poetry as well as in chemistry and physics. Alfred’s father, who wanted his sons to join his enterprise as engineers, disliked Alfred’s interest in poetry and found his son rather introverted."
+    },
+    {
+     "l": "",
+     "t": "In order to widen Alfred’s horizons his father sent him abroad for further training in chemical engineering. During a two year period Alfred Nobel visited Sweden, Germany, France and the United States. In Paris, the city he came to like best, he worked in the private laboratory of Professor T. J. Pelouze, a famous chemist. There he met the young Italian chemist Ascanio Sobrero who, three years earlier, had invented nitroglycerine, a highly explosive liquid. But it was considered too dangerous to be of any practical use. Although its explosive power greatly exceeded that of gunpowder, the liquid would explode in a very unpredictable manner if subjected to heat and pressure. Alfred Nobel became very interested in nitroglycerine and how it could be put to practical use in construction work. He also realized that the safety problems had to be solved and a method had to be developed for the controlled detonation of nitroglycerine."
+    },
+    {
+     "l": "",
+     "t": "After his return to Sweden in 1863, Alfred Nobel concentrated on developing nitroglycerine as an explosive. Several explosions, including one (1864) in which his brother Emil and several other persons were killed, convinced the authorities that nitroglycerine production was exceedingly dangerous. They forbade further experimentation with nitroglycerine within the Stockholm city limits and Alfred Nobel had to move his experimentation to a barge anchored on Lake Mälaren. Alfred was not discouraged and in 1864 he was able to start mass production of nitroglycerine. To make the handling of nitroglycerine safer Alfred Nobel experimented with different additives. He soon found that mixing nitroglycerine with kieselguhr would turn the liquid into a paste which could be shaped into rods of a size and form suitable for insertion into drilling holes. In 1867 he patented this material under the name of dynamite. To be able to detonate the dynamite rods he also invented a detonator (blasting cap) which could be ignited by lighting a fuse. These inventions were made at the same time as the pneumatic drill came into general use. Together these inventions drastically reduced the cost of blasting rock, drilling tunnels, building canals and many other forms of construction work."
+    },
+    {
+     "l": "",
+     "t": "The market for dynamite and detonating caps grew very rapidly and Alfred Nobel also proved himself to be a very skillful entrepreneur and businessman. Over the years he founded factories and laboratories in some 90 different places in more than 20 countries. Although he lived in Paris much of his life he was constantly traveling. When he was not traveling or engaging in business activities Nobel himself worked intensively in his various laboratories, first in Stockholm and later in other places. He focused on the development of explosives technology as well as other chemical inventions, including such materials as synthetic rubber and leather, artificial silk, etc. By the time of his death in 1896 he had 355 patents."
+    },
+    {
+     "l": "",
+     "t": "Intensive work and travel did not leave much time for a private life. At the age of 43 he was feeling like an old man. At this time he advertised in a newspaper “Wealthy, highly-educated elderly gentleman seeks lady of mature age, versed in languages, as secretary and supervisor of household.” The most qualified applicant turned out to be an Austrian woman, Countess Bertha Kinsky. After working a very short time for Nobel she decided to return to Austria to marry Count Arthur von Suttner. In spite of this Alfred Nobel and Bertha von Suttner remained friends and kept writing letters to each other for decades. Over the years Bertha von Suttner became increasingly critical of the arms race. She wrote a famous book, <em>Lay Down Your Arms</em> and became a prominent figure in the peace movement. No doubt this influenced Alfred Nobel when he wrote his final will which was to include a Prize for persons or organizations who promoted peace. Several years after the death of Alfred Nobel, the Norwegian Storting (Parliament) decided to award the 1905 Nobel Peace Prize to Bertha von Suttner."
+    },
+    {
+     "l": "",
+     "t": "Alfred Nobel died in San Remo, Italy, on December 10, 1896. When his will was opened it came as a surprise that his fortune was to be used for Prizes in Physics, Chemistry, Physiology or Medicine, Literature and Peace. The executors of his will were two young engineers, Ragnar Sohlman and Rudolf Lilljequist. They set about forming the Nobel Foundation as an organization to take care of the financial assets left by Nobel for this purpose and to coordinate the work of the Prize-Awarding Institutions. This was not without its difficulties since the will was contested by relatives and questioned by authorities in various countries."
+    },
+    {
+     "l": "",
+     "t": "Alfred Nobel’s greatness lay in his ability to combine the penetrating mind of the scientist and inventor with the forward-looking dynamism of the industrialist. Nobel was very interested in social and peace-related issues and held what were considered radical views in his era. He had a great interest in literature and wrote his own poetry and dramatic works. The Nobel Prizes became an extension and a fulfillment of his lifetime interests."
+    }
+   ],
+   "foot": [],
+   "groups": [
+    {
+     "type": "tfng",
+     "from": 1,
+     "to": 6,
+     "head": "Questions 1–6",
+     "instr": [
+      "Do the following statements agree with the information given in Reading Passage 1?",
+      "In boxes 1-6 on your answer sheet, write"
+     ],
+     "legend": [
+      [
+       "TRUE",
+       "if the statement agrees with the information"
+      ],
+      [
+       "FALSE",
+       "if the statement contradicts the information"
+      ],
+      [
+       "NOT GIVEN",
+       "if there is no information on this"
+      ]
+     ],
+     "labels": [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "items": [
+      {
+       "n": 1,
+       "t": "The first Nobel Prize was awarded in 1895."
+      },
+      {
+       "n": 2,
+       "t": "Nobel’s father wanted his son to have better education than what he had had."
+      },
+      {
+       "n": 3,
+       "t": "Nobel was an unsuccessful businessman."
+      },
+      {
+       "n": 4,
+       "t": "Bertha von Suttner was selected by Nobel himself for the first peace prize."
+      },
+      {
+       "n": 5,
+       "t": "The Nobel Foundation was established after the death of Nobel."
+      },
+      {
+       "n": 6,
+       "t": "Nobel’s social involvement was uncommon in the 1800s."
+      }
+     ]
+    },
+    {
+     "type": "html",
+     "from": 7,
+     "to": 13,
+     "head": "Questions 7–13",
+     "instr": [
+      "Complete the notes below using <strong>NO MORE THAN TWO WORDS</strong> from the passage.",
+      "Write your answers in boxes 7-13 on your answer sheet."
+     ],
+     "html": "<p class=\"n-h\"><strong>Education:</strong></p><p>Having accumulated a great fortune in his business, Nobel’s father determined to give his son the best education and sent him abroad to be trained in [[7]]. During Nobel’s study in Paris, he worked in a private laboratory, where he came in contact with a young chemist [[8]] and his invention nitroglycerine, a more powerful explosive than [[9]].</p><p class=\"n-h\"><strong>Benefits in construction works:</strong></p><p>Nobel became really interested in this new explosive and experimented on it. But nitroglycerine was too dangerous and was banned for experiments within the city of [[10]]. So Nobel had to move his experiments to a lake. To make nitroglycerine easily usable, Nobel invented dynamite along with [[11]] while in the meantime [[12]] became popular, all of which dramatically lowered the [[13]] of construction works.</p>"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "SLEEP",
+   "sub": "",
+   "paras": [
+    {
+     "l": "A",
+     "t": "Like many things about your body, scientists and medical professionals still have a lot to learn about the process of sleep. One earlier misconception that has now been revised is that the body completely slows down during sleep; it is now clear that the body’s major organs and regulatory systems continue to work actively – the lungs, heart and stomach for example. Another important part of the body also operates at night – the glands and lymph nodes, which strengthen the immune system. This is commonly why the body’s natural immunity is weakened with insufficient sleep."
+    },
+    {
+     "l": "B",
+     "t": "In some cases, certain systems actually become more active while we sleep. Hormones required for muscle development and growth, for instance, as well as the growth of new nerve cells. In the brain, activity of the pathways needed for learning and memory is increased."
+    },
+    {
+     "l": "C",
+     "t": "Another common myth about sleep is that the body requires less sleep the older we get. Whilst it is true that babies need 16 hours compared to 9 hours and 8 hours respectively for teenagers and adults, this does not mean that older people need less sleep. However, what is true is that for a number of different factors, they often get less sleep or find their sleep less refreshing. This is because as people age, they spend less time in the deep, restful stages of sleep and are more easily awakened. Older people are also more likely to have medical conditions that affect their sleep, such as insomnia, sleep apnoea and heart problems."
+    },
+    {
+     "l": "D",
+     "t": "Getting a good sleep is not just a matter of your head hitting the pillow at night and waking up in the morning. Your sleep goes in cycles throughout the night, moving back and forth between deep restorative sleep and more alert stages with dreaming. As the night progresses, you spend more time in a lighter dream sleep."
+    },
+    {
+     "l": "E",
+     "t": "Sleep patterns can be broken down into two separate and distinct stages – REM and NREM sleep. REM (Rapid Eye Movement) sleep is when you dream. You usually have 3 to 5 periods of REM sleep each night, lasting from 5 minutes to over an hour, during which time your body’s activities increase. Breathing becomes fast, shallow and uneven, with an increase in brain activity, heartbeat and blood pressure. Although your major muscles generally don’t move, fingers and toes may twitch and body temperature changes and you may sweat or shiver."
+    },
+    {
+     "l": "F",
+     "t": "Research has concluded that this sleep is most important for your brain. It is when it is most active, processing emotions and memories and relieving stress. The areas used for learning and developing more skills are activated. In fact, the brain waves measured during REM sleep are similar to those measured when awake."
+    },
+    {
+     "l": "G",
+     "t": "NREM (Non-Rapid Eye Movement) sleep is dreamless sleep. NREM sleep consists of four stages of deeper and deeper sleep. As you move through the stages, you become more relaxed, less aware of what is happening around you and more difficult to wake. Your body’s activity will also decrease as you move through the NREM stages, acting in the opposite manner to REM sleep. Stage 1 of NREM sleep is when you are falling to sleep. This period generally lasts between 5 and 10 minutes, during which time you can be woken easily. During stage 2, you are in a light sleep – the in-between stage before you fall into a deep sleep. It lasts about 20 minutes. In stage 3, deep sleep begins, paving the way for stage 4, in which you are difficult to awake and unaware of anything around you. This is when sleep walking and talking can occur. This is the most important stage for your body. Your brain has slowed right down and is recovering. Blood flow is redirected from your brain to your large muscles allowing them to mend any damage from your day at work. People woken quickly from stage 4 sleep often feel a sense of disorientation, which is why it is helpful to use an alarm clock with an ascending ring."
+    },
+    {
+     "l": "H",
+     "t": "About an hour and a half into your sleep cycle you will go from deep Stage 4 sleep back into light Stage 2 sleep, then into REM sleep, before the cycle begins again. About 75% of your sleep is NREM sleep. If you sleep for eight hours, about six of them will be NREM sleep. As the night progresses, you spend more time in dream sleep and lighter sleep."
+    },
+    {
+     "l": "I",
+     "t": "When you constantly get less sleep (even 1 hour less) than you need each night, it is called sleep debt. You may pay for it in daytime drowsiness, trouble concentrating, moodiness, lower productivity and increased risk of falls and accidents. Although a daytime nap cannot replace a good night’s sleep, it can help make up for some of the harm done as a result of sleep debt. But avoid taking a nap after 3 pm as late naps may stop you getting to sleep at night. And avoid napping for longer than 30 minutes as longer naps will make it harder to wake up and get back into the swing of things."
+    }
+   ],
+   "foot": [],
+   "groups": [
+    {
+     "type": "tfng",
+     "from": 14,
+     "to": 17,
+     "head": "Questions 14–17",
+     "instr": [
+      "Do the following statements agree with the information given in the reading passage?",
+      "In boxes 14-17 on your answer sheet write"
+     ],
+     "legend": [
+      [
+       "TRUE",
+       "if the statement is true"
+      ],
+      [
+       "FALSE",
+       "if the statement is false"
+      ],
+      [
+       "NOT GIVEN",
+       "if the information is not given in the passage"
+      ]
+     ],
+     "labels": [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "items": [
+      {
+       "n": 14,
+       "t": "It was previously believed that biological processes slowed during sleep."
+      },
+      {
+       "n": 15,
+       "t": "Teenagers lose less sleep than adults when they have a medical condition."
+      },
+      {
+       "n": 16,
+       "t": "During the night, our sleep becomes increasingly deep."
+      },
+      {
+       "n": 17,
+       "t": "Lack of sleep can cause heart problems and other medical conditions."
+      }
+     ]
+    },
+    {
+     "type": "html",
+     "from": 18,
+     "to": 21,
+     "head": "Questions 18–21",
+     "instr": [
+      "Complete the sentences below using <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> from the passage for each answer.",
+      "Write your answers in boxes 18–21 on your answer sheet."
+     ],
+     "html": "<p>REM sleep can help reduce [[18]] During REM sleep, [[19]] are similar to those recorded whilst awake. During Stage 1 NREM sleep, you can be [[20]] with little effort. Suddenly being woken from deep sleep can cause [[21]]</p>"
+    },
+    {
+     "type": "multi",
+     "from": 22,
+     "to": 23,
+     "head": "Questions 22 and 23",
+     "instr": [
+      "Choose <strong>TWO</strong> letters, <strong>A-E</strong>.",
+      "Write your answers in boxes 22-23.",
+      "<strong>NB</strong> Your answers may be given in either order."
+     ],
+     "prompt": "<strong>REM sleep</strong>",
+     "options": {
+      "A": "is more common for younger people.",
+      "B": "is when we dream.",
+      "C": "may cause your extremities to move of their own accord.",
+      "D": "lasts about an hour a night.",
+      "E": "is when the brain is most relaxed."
+     }
+    },
+    {
+     "type": "select",
+     "from": 24,
+     "to": 26,
+     "head": "Questions 24–26",
+     "instr": [
+      "The reading passage has nine paragraphs, <strong>A-I</strong>.",
+      "Which paragraph contains the following information?",
+      "Write the correct letter <strong>A-I</strong> in boxes 24-26."
+     ],
+     "letters": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+     ],
+     "items": [
+      {
+       "n": 24,
+       "t": "Differences in sleep patterns between generations"
+      },
+      {
+       "n": 25,
+       "t": "Brain activity is limited as resources are diverted"
+      },
+      {
+       "n": 26,
+       "t": "Repetition of the cycle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Rebranding art museums",
+   "sub": "<em>A study of the reopened National Gallery of Victoria</em>",
+   "paras": [
+    {
+     "l": "",
+     "t": "As anyone with even a passing interest in cultural institutions will know, art museums are adapting to keep up with changes in society. Do any of these newly developed spaces indicate a fundamental shift in the ways we engage with art at the beginning of the twenty-first century? The answer is a qualified Yes - and also, it must be said, No. A clear sense of this can be gained by considering the 2003 redevelopment of the National Gallery of Victoria (NGV) in Melbourne, Australia’s second-largest city, in the light of the aspirations embodied in the original building that served as its template."
+    },
+    {
+     "l": "",
+     "t": "The first building was considered a thoroughly modern museum when it opened to the public in 1968. We should not forget that it was not all bad; there were certainly innovative aspects that one must credit to the vision and insight of the architect, Roy Grounds. For one thing, the 1968 building signaled a strong sense of engagement both in its design and layout."
+    },
+    {
+     "l": "",
+     "t": "It was set apart from traditional notions of art museums, and over the years, this idea has been questioned and superseded by the growing impetus towards an alternative model of the museum - one that engages the public in more open-ended ways. The layout of its galleries was designed to facilitate the rapid and efficient circulation of visitors. It also contained a series of greatly expanded temporary exhibition galleries and a vast Great Hall, which represented an unprecedented emphasis on the ancillary roles of corporate functions and public performances in the contemporary museum."
+    },
+    {
+     "l": "",
+     "t": "This last feature might have seemed excessive to some, yet how wise it has proven over the years as museums have come to place increasing emphasis on corporate sponsorship and the need to generate additional funds via room hire. Furthermore, the Great Hall has, for forty years, provided an area for children to roam at large before being escorted through the much less spatially accommodating galleries themselves. As an unintimidating introduction to the lifelong rigors of visiting art museums, its impact on attendance cannot be overestimated."
+    },
+    {
+     "l": "",
+     "t": "At the same time, other aspects of the 1968 NGV have not withstood the test of time so well. Foremost among these are the huge expanse of the exterior’s windowless wall and the surrounding moat, which creates a rather unwelcoming expression of the institution."
+    },
+    {
+     "l": "",
+     "t": "With these considerations in mind, Mario Bellini’s redeveloped NGV opened in 2003, and his design reflects what the new, improved, twenty-first-century global museum feels it should be emphasizing to its visitors. Here, the institution’s energies are focused not so much on the technical subtleties of how to design the galleries themselves, but rather on presenting to the public a spectacular image of the museum itself as a welcoming yet efficient facilitator of social interaction, popular entertainment, and public knowledge."
+    },
+    {
+     "l": "",
+     "t": "All of this is certainly impressive, but where has the art gone? We are not allowed to see the exhibitions until we have completed the necessary inductions. We are greeted by a hugely expanded cloakroom, screening off our vision to the right, followed by a large visitor information office leading to the ticket booths. Above us is the café, and to our left, we cannot escape the NGV shop, set alongside the exit."
+    },
+    {
+     "l": "",
+     "t": "And what of the redesigned galleries themselves? In fact, they represent a wonderfully elegant reframing of the permanent collections in ways that should offer first-time visitors and seasoned members alike many new avenues for engagement in the years to come. But herein lies the conundrum posed by the NGV renovation and by the global sweep of new museum projects more generally. The mainstay elements of a permanent collection can become all too easily lost in the increased prominence that these rebranding exercises tend to place on the more glamorously spectacular aspects of the institution itself."
+    },
+    {
+     "l": "",
+     "t": "At its most extreme, this results in the construction of new buildings that supplant the artworks inside them, becoming the major attractions themselves."
+    },
+    {
+     "l": "",
+     "t": "These challenges are most keenly felt in the area of the temporary exhibition. Entrance to the NGV permanent collection is now free, so the NGV needs something to keep the paying public coming back. The answer lies in the international ‘blockbuster’ exhibition."
+    },
+    {
+     "l": "",
+     "t": "For example, The Impressionists netted a total of 380,000 visitors, making it one of the most popular exhibitions in Australian history. There has also been, it needs to be said, a commendable attempt to leaven the international masterpieces with selected highlights from the permanent collection. Overall, though, the prevalence of these ‘rental’ blockbusters cannot help but introduce a certain ‘off-the-rack’ feeling to the institution’s exhibition program."
+    },
+    {
+     "l": "",
+     "t": "More importantly, they narrow the options for other worthy but less glamorous projects, and they take energy away from the curators’ potential to do further work on and around the permanent collection itself."
+    },
+    {
+     "l": "",
+     "t": "Yet the show must go on, and shows can’t exist without the public. Even the most adroit organization, as the NGV assuredly is, needs to be able to juggle numerous, often conflicting priorities:"
+    },
+    {
+     "l": "",
+     "t": "• The need to advance scholarship versus the imperative of access."
+    },
+    {
+     "l": "",
+     "t": "• The need to introduce audiences to new areas versus the necessity of luring them in with instant brand recognition."
+    },
+    {
+     "l": "",
+     "t": "Nobody said it was going to be easy, and the effect of too much innovation in museums can be disastrous."
+    }
+   ],
+   "foot": [],
+   "groups": [
+    {
+     "type": "mcq",
+     "from": 27,
+     "to": 30,
+     "head": "Questions 27–30",
+     "instr": [
+      "Choose the correct letter, <strong>A, B, C</strong> or <strong>D</strong>."
+     ],
+     "items": [
+      {
+       "n": 27,
+       "q": "What is the writer doing in paragraph 1?",
+       "options": {
+        "A": "Comparing the old NGV with the new NGV",
+        "B": "Describing the role of art museums in Australian culture",
+        "C": "Considering the influence of gallery design on art appreciation",
+        "D": "Suggesting there has been little recent change in gallery design"
+       }
+      },
+      {
+       "n": 28,
+       "q": "The writer criticises the old NGV because",
+       "options": {
+        "A": "the permanent collection was poorly displayed.",
+        "B": "the building tended to make art seem remote.",
+        "C": "Asian and Pacific art was neglected.",
+        "D": "the foyer resembled a shop."
+       }
+      },
+      {
+       "n": 29,
+       "q": "What does the writer notice about the new NGV?",
+       "options": {
+        "A": "He thinks the ticket booths are well positioned.",
+        "B": "He is upset that he is made to move so quickly.",
+        "C": "He is frustrated because the art is obscured by the entrance.",
+        "D": "He thinks the redevelopment fails to keep up with international trends."
+       }
+      },
+      {
+       "n": 30,
+       "q": "The writer argues that rental ‘blockbuster’ exhibitions",
+       "options": {
+        "A": "should be cheaper.",
+        "B": "are a financial necessity.",
+        "C": "should be increased in number.",
+        "D": "allow the museum to present an original programme."
+       }
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "from": 31,
+     "to": 35,
+     "head": "Questions 31–35",
+     "instr": [
+      "Do the following statements agree with the claims of the writer?"
+     ],
+     "legend": [
+      [
+       "YES",
+       "if the statement agrees with the claims of the writer"
+      ],
+      [
+       "NO",
+       "if the statement contradicts the claims of the writer"
+      ],
+      [
+       "NOT GIVEN",
+       "if it is impossible to say what the writer thinks about this"
+      ]
+     ],
+     "labels": [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "items": [
+      {
+       "n": 31,
+       "t": "Roy Grounds’s design failed to recognise the importance of functions and performances in museums."
+      },
+      {
+       "n": 32,
+       "t": "Mario Bellini’s new NGV rejects international museum design trends."
+      },
+      {
+       "n": 33,
+       "t": "Mario Bellini’s work on subsequent museum projects has been less successful than that on the NGV."
+      },
+      {
+       "n": 34,
+       "t": "The NGV monitors the number of first-time visitors to permanent collections."
+      },
+      {
+       "n": 35,
+       "t": "Too much change may have negative impacts on museums."
+      }
+     ]
+    },
+    {
+     "type": "box",
+     "from": 36,
+     "to": 40,
+     "head": "Questions 36–40",
+     "instr": [
+      "Complete each sentence with the correct ending, <strong>A-G</strong>, below."
+     ],
+     "boxTitle": "Endings",
+     "options": {
+      "A": "The museum programme will lose its individuality.",
+      "B": "The museum will lose credibility.",
+      "C": "The art loses its importance.",
+      "D": "It will have to balance opposing demands.",
+      "E": "This will encourage museum visitors in the future.",
+      "F": "It will have the capability of increasing revenue.",
+      "G": "The architect’s reputation might suffer."
+     },
+     "items": [
+      {
+       "n": 36,
+       "t": "If a large space is available in the museum,"
+      },
+      {
+       "n": 37,
+       "t": "If children are allowed to move freely in parts of the gallery,"
+      },
+      {
+       "n": 38,
+       "t": "If too much emphasis is placed on the museum building itself,"
+      },
+      {
+       "n": 39,
+       "t": "If there is an over-reliance on blockbuster exhibitions,"
+      },
+      {
+       "n": 40,
+       "t": "If the NGV wants to continue to be successful,"
+      }
+     ],
+     "after": false
+    }
+   ]
+  }
+ ]
+}

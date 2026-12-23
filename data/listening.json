@@ -1,0 +1,268 @@
+{
+ "parts": [
+  {
+   "n": 1,
+   "title": "",
+   "audio": "audio/part1.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 1,
+     "to": 10,
+     "head": "Questions 1–10",
+     "instr": [
+      "Complete the notes below.",
+      "Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>Rooms to hire for parties</strong></p><p class=\"n-h\"><strong>The Exchange Hotel</strong></p><p>Number of seated guests possible: 45</p><p>Room on the [[1]] floor</p><p>Large, bright room with a good [[2]]</p><p>Cost: £32 with buffet per person (minimum number of people: [[3]] )</p><p>Available any [[4]] in April</p><p class=\"n-h\"><strong>The [[5]] Hotel</strong></p><p>Large room</p><p>In the [[6]] area of the city</p><p>Room on ground floor with a small [[7]] for guests to use</p><p>Cost: £36 with buffet per person</p><p>Available: 13th and 20th April</p><p class=\"n-h\"><strong>Booking information</strong></p><p>Bookings held for a [[8]]</p><p>Final payment of [[9]] % required 10 days before booking</p><p>Need to confirm guests and menu 5 days in advance</p><p>To book, phone [[10]] on Monday</p>"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "",
+   "audio": "audio/part2.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 11,
+     "to": 13,
+     "head": "Questions 11–13",
+     "instr": [
+      "Complete the note below",
+      "Write <strong>NO MORE THAN TWO WORDS</strong> in each gap"
+     ],
+     "html": "<p class=\"n-title\"><strong>Expedition across Attora mountains</strong></p><p>Leader: Charles Owen</p><p>Prepared a [[11]] for the trip</p><p>Total length of the trip [[12]]</p><p>Climbed highest peak in [[13]]</p>"
+    },
+    {
+     "type": "mcq",
+     "from": 14,
+     "to": 15,
+     "head": "Questions 14–15",
+     "instr": [
+      "Choose the correct letters <strong>A - C</strong>"
+     ],
+     "items": [
+      {
+       "n": 14,
+       "q": "What took the group by surprise?",
+       "options": {
+        "A": "the amount of rain",
+        "B": "the number of possible routes",
+        "C": "the length of the journey"
+       }
+      },
+      {
+       "n": 15,
+       "q": "How did Charles feel about having to change routes?",
+       "options": {
+        "A": "He reluctantly accepted to it",
+        "B": "He was irritated by the diversion",
+        "C": "It made no difference to his enjoyment."
+       }
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "from": 16,
+     "to": 18,
+     "head": "Questions 16–18",
+     "instr": [
+      "Choose <strong>THREE</strong> letters A - F"
+     ],
+     "prompt": "What does Charles say about his friends?",
+     "options": {
+      "A": "He met them at one stage on the trip",
+      "B": "They kept all their meeting arrangements",
+      "C": "One of them helped arrange the transport",
+      "D": "One of them owned the hostel they stayed in",
+      "E": "Some of them travelled with him",
+      "F": "Only one group lasted the 96 days"
+     }
+    },
+    {
+     "type": "multi",
+     "from": 19,
+     "to": 20,
+     "head": "Questions 19 and 20",
+     "instr": [
+      "Choose <strong>TWO</strong> letters A - E"
+     ],
+     "prompt": "What does Charles say about the donkeys?",
+     "options": {
+      "A": "He rode them when he was tired",
+      "B": "He named them after places",
+      "C": "One of them died",
+      "D": "They behaved unpredictably",
+      "E": "They were very small"
+     }
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "",
+   "audio": "audio/part3.mp3",
+   "groups": [
+    {
+     "type": "box",
+     "from": 21,
+     "to": 26,
+     "head": "Questions 21–26",
+     "instr": [
+      "What did findings of previous research claim about the personality traits a child is likely to have because of their position in the family?",
+      "Choose <strong>SIX</strong> answers from the list below and match the correct letter, <strong>A - H</strong> to question 21 - 26"
+     ],
+     "boxTitle": "Personality traits",
+     "options": {
+      "A": "outgoing",
+      "B": "selfish",
+      "C": "independent",
+      "D": "attention-seeking",
+      "E": "introverted",
+      "F": "co-operative",
+      "G": "caring",
+      "H": "competitive"
+     },
+     "after": false,
+     "items": [
+      {
+       "n": 21,
+       "t": "the eldest child"
+      },
+      {
+       "n": 22,
+       "t": "a middle child"
+      },
+      {
+       "n": 23,
+       "t": "the youngest child"
+      },
+      {
+       "n": 24,
+       "t": "a twin"
+      },
+      {
+       "n": 25,
+       "t": "an only child"
+      },
+      {
+       "n": 26,
+       "t": "a child with much older siblings"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "from": 27,
+     "to": 28,
+     "head": "Questions 27–28",
+     "instr": [
+      "Choose the correct letters <strong>A - C</strong>."
+     ],
+     "items": [
+      {
+       "n": 27,
+       "q": "What do the speakers say about the evidence relating to birth order and academic success?",
+       "options": {
+        "A": "There is conflicting evidence about whether oldest children perform best in intelligence tests.",
+        "B": "There is little doubt that birth order has less influence on academic achievement than socioeconomic status",
+        "C": "Some studies have neglected to include important factors such as family size."
+       }
+      },
+      {
+       "n": 28,
+       "q": "What does Ruth think is surprising about the difference in oldest children’s academic performance?",
+       "options": {
+        "A": "It is mainly thanks to their role as teachers for their younger siblings.",
+        "B": "The advantages they have only lead to a slightly higher level of achievement.",
+        "C": "The extra parental attention they receive at a young age makes little difference."
+       }
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "from": 29,
+     "to": 30,
+     "head": "Questions 29 and 30",
+     "instr": [
+      "Choose <strong>TWO</strong> letters A - E"
+     ],
+     "prompt": "Which TWO experiences of sibling rivalry do the speakers agree has been valuable for them?",
+     "options": {
+      "A": "learning to share",
+      "B": "learning to stand up for oneself",
+      "C": "learning to be a good loser",
+      "D": "learning to be tolerant",
+      "E": "learning to say sorry"
+     }
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "",
+   "audio": "audio/part4.mp3",
+   "groups": [
+    {
+     "type": "box",
+     "from": 31,
+     "to": 36,
+     "head": "Questions 31–36",
+     "instr": [
+      "Which of the following descriptions is appropriate for the hat color below?",
+      "Choose <strong>SIX</strong> answers from the list below and write the correct letter <strong>A-F</strong>, next to Questions 31-36."
+     ],
+     "boxTitle": "List of hat color",
+     "options": {
+      "A": "Black",
+      "B": "Blue",
+      "C": "Green",
+      "D": "Red",
+      "E": "White",
+      "F": "Yellow"
+     },
+     "after": false,
+     "items": [
+      {
+       "n": 31,
+       "t": "A creative response - be inventive"
+      },
+      {
+       "n": 32,
+       "t": "An emotional response - use intuition"
+      },
+      {
+       "n": 33,
+       "t": "A managerial response - like control"
+      },
+      {
+       "n": 34,
+       "t": "An optimistic response - be encouraging"
+      },
+      {
+       "n": 35,
+       "t": "A pessimistic response - be wary"
+      },
+      {
+       "n": 36,
+       "t": "A rational response - focus on data"
+      }
+     ]
+    },
+    {
+     "type": "html",
+     "from": 37,
+     "to": 40,
+     "head": "Questions 37–40",
+     "instr": [
+      "Write <strong>NO MORE THAN TWO WORDS</strong> in each gap"
+     ],
+     "html": "<p class=\"n-title\"><strong>The stepladder technique</strong></p><div class=\"flow\"><div class=\"flow-box\"><p><strong>Step 1</strong></p><p>[[37]] Members presented the task</p></div><p class=\"flow-arrow\">↓</p><div class=\"flow-box\"><p><strong>Step 2</strong></p><p>A [[38]] of two members is created</p></div><p class=\"flow-arrow\">↓</p><div class=\"flow-box\"><p><strong>Step 3</strong></p><p>third member added; discuss [[39]] together</p></div><p class=\"flow-arrow\">↓</p><div class=\"flow-box\"><p><strong>Step 4</strong></p><p>Repeat the process adding fourth member</p></div><p class=\"flow-arrow\">↓</p><div class=\"flow-box\"><p><strong>Step 5</strong></p><p>All members reach a/an [[40]]</p></div></div>"
+    }
+   ]
+  }
+ ]
+}

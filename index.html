@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>IELTS 11 | MOCK TEST 9</title>
+<link rel="stylesheet" href="assets/theme.css">
+<link rel="stylesheet" href="assets/mock.css">
+</head>
+<body class="mock-home">
+<header class="topbar"><div class="topbar-inner"><span class="brand"><span class="brand-mark" aria-hidden="true">IH</span>IELTS Harper Portal</span><span class="topbar-link test-badge">Test mode</span></div></header>
+<main class="container">
+<h1>IELTS 11 | MOCK TEST 9</h1>
+<p class="summary">Listening (about 30 minutes, 40 questions), Reading (60 minutes, 40 questions) and Writing (60 minutes, Task 1 and Task 2), taken in test mode, one after the other.</p>
+<section class="q-group" id="rules-card">
+<h2>Before you start</h2>
+<ul class="rules">
+<li>This is a <strong>real test</strong>. You can do it <strong>once</strong>, and you cannot go back after you submit.</li>
+<li><strong>Do not leave this page</strong>: no other tab, window or app, no dictionary, no translator, no AI. If you leave, it is counted and your teacher is told. <strong>On the third time, your test is submitted automatically.</strong></li>
+<li>Do not reload or close this page. You can select and highlight text in the test, and copy it into an answer box. Pasting anything that was not copied from the test does not work.</li>
+<li>The test opens in <strong>full screen</strong>. Stay in full screen. If you leave full screen, press the button to go back.</li>
+<li>Take the three parts in order: <strong>Listening, Reading, Writing</strong>. After the Reading test you have a <strong>short break of 2 minutes at most</strong>, then the Writing test starts (you may start earlier).</li>
+<li>Your teacher gets your answers and your score. You see your Listening and Reading score and the answer key only when your teacher releases them, after the whole class has finished.</li>
+</ul>
+<p class="note">Use a computer with headphones and a stable internet connection. Close every other tab and program first. You will need about 2 and a half hours in total. Sign in to the IELTS Harper Portal before you start: the Writing test is in the portal.</p>
+</section>
+<section class="q-group" id="name-card">
+<h2>Your name</h2>
+<p>Please type your name. Your teacher sees your results under this name.</p>
+<form id="name-form" novalidate>
+<label for="nm-input">Your full name</label>
+<input id="nm-input" type="text" maxlength="40" autocomplete="name" spellcheck="false">
+<p class="name-error" id="nm-error" role="alert"></p>
+<button type="submit" class="btn btn-primary" id="nm-save">Save my name</button>
+</form>
+<p class="who" id="who" hidden></p>
+</section>
+<section class="q-group" id="tests-card">
+<h2>Choose a test</h2>
+<ul class="menu-list mock-menu">
+<li><a href="listening.html" id="go-listening" class="locked-link"><span><span class="item-title">Listening</span><span class="item-note">4 parts · 40 questions · about 30 minutes · headphones needed</span></span><span class="state" id="st-listening">Not started</span></a></li>
+<li><a href="reading.html" id="go-reading" class="locked-link"><span><span class="item-title">Reading</span><span class="item-note">3 passages · 40 questions · 60 minutes</span></span><span class="state" id="st-reading">Not started</span></a></li>
+<li><a href="#" id="go-writing" class="locked-link"><span><span class="item-title">Writing</span><span class="item-note">Task 1 and Task 2 · 60 minutes · opens in the Harper portal after Reading</span></span><span class="state" id="st-writing">Do the Listening and Reading tests first</span></a></li>
+</ul>
+<p class="note" id="home-msg" role="status"></p>
+</section>
+<section class="q-group" id="results-card" hidden>
+<h2>Your Listening and Reading results</h2>
+<p>Your score and the correct answers appear here after the whole class has finished and your teacher releases them. Check back later.</p>
+<a class="btn btn-primary" href="results.html" id="go-results">Check my results</a>
+</section>
+</main>
+<script src="assets/mock.js" data-page="home"></script>
+</body>
+</html>

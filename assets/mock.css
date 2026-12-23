@@ -1,0 +1,237 @@
+/* Test mode on top of the portal look (theme.css). */
+
+.test-badge {
+  background: var(--brand-soft);
+  border-color: var(--brand);
+  color: var(--brand);
+  cursor: default;
+}
+.test-badge:hover { background: var(--brand-soft); }
+
+/* Only the test itself (passages and questions) can be selected, so that a word or phrase can be copied into an
+   answer box. The bars, buttons and pop-ups stay unselectable. Nothing can be dragged. */
+body.mock,
+body.mock * {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+}
+body.mock main,
+body.mock main *:not(.splitter):not(button):not(select):not(option) {
+  -webkit-user-select: text;
+  user-select: text;
+}
+body.mock input[type='text'],
+body.mock .ih-note textarea {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+/* Short message when a paste is refused. */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 84px;
+  transform: translateX(-50%);
+  z-index: 120;
+  max-width: min(92vw, 460px);
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: #1c1917;
+  color: #fff;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  pointer-events: none;
+}
+.toast[hidden] { display: none; }
+body.mock-home { -webkit-user-select: none; user-select: none; }
+body.mock-home input[type='text'] { -webkit-user-select: text; user-select: text; }
+
+@media print {
+  body { display: none !important; }
+}
+
+/* Nothing of the test is visible until the student has pressed Start. */
+body.locked main,
+body.locked .part-tabs,
+body.locked .progress-bar,
+body.locked .toolbar { visibility: hidden; }
+
+.shield { display: none; }
+body.away .shield {
+  display: block;
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: var(--card);
+}
+
+/* ---- Home ---- */
+.rules { margin: 0 0 10px; padding-left: 1.2em; line-height: 1.55; }
+.rules li { margin-bottom: 6px; }
+.note { color: var(--muted); font-size: 0.9rem; margin: 8px 0 0; }
+#name-form label { display: block; font-weight: 600; margin-bottom: 6px; }
+#name-form input { width: 100%; max-width: 420px; box-sizing: border-box; padding: 10px 12px; font-size: 1rem; }
+.who { margin: 10px 0 0; }
+.mock-menu { list-style: none; padding: 0; margin: 0; }
+.mock-menu a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+  color: var(--ink);
+  text-decoration: none;
+}
+.mock-menu a:hover { background: var(--brand-soft); }
+.mock-menu .item-title { display: block; font-weight: 700; font-size: 1.1rem; color: var(--heading); }
+.mock-menu .item-note { display: block; color: var(--muted); font-size: 0.9rem; }
+.mock-menu .state { font-weight: 700; color: var(--brand); white-space: nowrap; }
+.mock-menu a.locked-link { opacity: 0.5; pointer-events: none; }
+.mock-menu a.done { opacity: 0.75; pointer-events: none; }
+.mock-menu a.done .state { color: var(--ok); }
+
+/* ---- Part / passage tabs ---- */
+.part-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 8px 20px;
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+}
+.part-tab {
+  font: inherit;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 6px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--brand);
+  background: var(--card);
+  color: var(--brand);
+  cursor: pointer;
+}
+.part-tab.active { background: var(--brand); color: var(--on-brand); }
+.part-h { color: var(--heading); margin: 0 0 12px; }
+.part-q { color: var(--muted); font-size: 0.9rem; font-weight: 600; margin: 0 0 6px; }
+.part-h .part-q { margin-left: 8px; }
+.spend { color: var(--muted); font-size: 0.9rem; margin: 0 0 14px; }
+.standfirst { color: var(--muted); }
+.audio-state { margin: 0; font-weight: 600; color: var(--brand); }
+
+.box-title { margin: 0 0 8px; }
+.n-title { font-size: 1.05rem; margin: 0 0 8px; }
+.n-h { margin: 12px 0 2px; }
+.content li.sb { list-style: circle; margin-left: 1.2em; }
+.stem { line-height: 1.5; }
+.q .stem { margin-left: 4px; }
+.match-row { display: flex; align-items: baseline; gap: 8px; margin-bottom: 6px; }
+.match-input { padding-left: 2.4em; }
+
+/* Layout: one pane (Listening) or passage + questions (Reading), with the number bar at the bottom. */
+@media (min-width: 900px) {
+  body.mock.reading main.single { grid-template-columns: minmax(0, 1fr); }
+  body.mock .parts { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
+  body.mock .parts > .part:not([hidden]) { flex: 1 1 auto; min-height: 0; display: flex; }
+  body.mock .parts > .part > .split { flex: 1 1 auto; min-height: 0; }
+}
+body.mock main.single .splitter { display: none; }
+.part[hidden], .name-overlay[hidden] { display: none !important; }
+@media (max-width: 899px) {
+  .part-tabs { padding: 8px 12px; }
+}
+
+/* ---- Warnings ---- */
+.name-box { max-height: 92vh; overflow-y: auto; }
+.name-box .rules { font-size: 0.95rem; }
+.warn-count { font-weight: 800; color: var(--danger); }
+#modal { z-index: 200; }
+.sound-row { margin: 8px 0; }
+.btn[disabled] { opacity: 0.5; cursor: not-allowed; }
+
+[hidden]{display:none !important}
+
+/* ---- Results page ---- */
+.res-card { margin: 0 0 1.25rem; }
+.res-score { font-size: 1.15rem; margin: 0 0 0.75rem; }
+.res-score strong { color: var(--heading); }
+.res-table { width: 100%; font-size: 0.95rem; }
+.res-table th { background: var(--brand-soft); font-size: 0.85rem; }
+.res-table td.q { width: 3rem; font-weight: 700; text-align: center; }
+.res-table td.mark { width: 2.5rem; text-align: center; font-weight: 700; }
+.res-table tr.right td.mark { color: var(--ok); }
+.res-table tr.wrong td.mark { color: var(--danger); }
+.res-table tr.wrong { background: var(--danger-soft); }
+.res-table .blank { color: var(--muted); font-style: italic; }
+.res-guide { margin: 1rem 0 0; }
+
+/* Question numbers: the badge sits inside the left edge of its answer box, centred on the box. */
+.qn { vertical-align: middle; line-height: 1; }
+.content li, .content p { line-height: 2.1; }
+.gap { position: relative; display: inline-flex; align-items: center; vertical-align: middle; gap: 0; }
+.gap .qn { position: absolute; left: 6px; top: 50%; transform: translateY(-50%); z-index: 1; pointer-events: none; }
+.gap input[type='text'], .gap select { height: 2.2rem; box-sizing: border-box; padding: 0 8px 0 calc(1.9em + 14px); }
+.gap input[type='text'] { width: 10.5em; }
+.match-row { align-items: center; }
+.match-input select { height: 2.2rem; }
+.progress-bar .nav-btn { display: inline-grid; place-items: center; padding: 0; line-height: 1; }
+
+/* ---- Reading: passages live in the bottom bar. The open passage shows its question numbers, the others show "x of n". ---- */
+.pg-bar { display: flex; align-items: flex-end; justify-content: center; flex-wrap: wrap; gap: 6px 22px; padding: 6px 16px 8px; }
+.pg { display: flex; flex-direction: column; gap: 5px; }
+.pg-seg { height: 4px; border-radius: 2px; background: var(--line); overflow: hidden; }
+.pg-seg i { display: block; width: 0; height: 100%; background: var(--brand); transition: width 0.2s ease; }
+.pg-row { display: flex; align-items: center; gap: 10px; }
+.pg-label { text-transform: uppercase; letter-spacing: 0.02em; font-size: 0.8rem; padding: 4px 10px; border-radius: 8px; border: 1px solid transparent; background: transparent; color: var(--heading); }
+.pg-label:hover { background: var(--brand-soft); }
+.pg-label.active { background: transparent; color: var(--brand); border-color: var(--brand); }
+.pg-count { color: var(--muted); font-size: 0.85rem; white-space: nowrap; }
+.pg-count b { color: var(--heading); }
+.pg-chips { display: none; gap: 4px; flex-wrap: wrap; }
+.pg:has(.pg-label.active) .pg-chips { display: flex; }
+.pg:has(.pg-label.active) .pg-count { display: none; }
+body.teacher .pg-count { display: none; }
+
+/* ---- Titles of notes, tables and boxes inside the questions are centred ---- */
+.n-title, .box-title { text-align: center; }
+
+/* Explanations page */
+.expl { border-top: 1px solid #d9d9d9; padding: 10px 0; line-height: 1.5; }
+.expl p { margin: 0 0 6px; }
+
+/* Plan or map picture in a Listening question group */
+.plan-fig { margin: 12px 0; text-align: center; }
+.plan-img { max-width: min(100%, 560px); max-height: 65vh; width: auto; height: auto; border: 1px solid var(--line, #d9dde3); border-radius: 6px; background: #fff; }
+
+/* Status and arrow sit in fixed columns, so they line up from one row to the next. */
+.mock-menu a { display: grid; grid-template-columns: minmax(0, 1fr) 12rem 2.25rem; column-gap: 16px; }
+.mock-menu .state { white-space: normal; text-align: center; }
+.mock-menu a::after { justify-self: end; }
+@media (max-width: 599px) {
+  .mock-menu a { grid-template-columns: minmax(0, 1fr) 2.25rem; row-gap: 6px; }
+  .mock-menu .state { grid-column: 1; grid-row: 2; text-align: left; }
+  .mock-menu a::after { grid-column: 2; grid-row: 1 / span 2; }
+}
+
+/* Notes, tables, flow charts and diagrams typed as HTML */
+.n-h { margin: 12px 0 2px; }
+.content p.short-q { margin: 0 0 10px; }
+.tablewrap { overflow-x: auto; margin: 0 0 10px; }
+.qtable { width: 100%; }
+.content .qtable td p, .content .qtable li { line-height: 2.2; }
+.qtable td, .qtable th { line-height: 2.2; }
+.flow { display: flex; flex-direction: column; align-items: center; }
+.flow-box { border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; text-align: center; line-height: 2.2; max-width: 100%; box-sizing: border-box; }
+.flow-box p { margin: 0; }
+.content p.flow-arrow, .flow-arrow { margin: 0; line-height: 1.3; color: var(--muted); }
+.flow-cols { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 12px; width: 100%; }
+.flow-cols > div { display: flex; flex-direction: column; align-items: center; flex: 1 1 9em; }
+.diagram-gaps { display: grid; grid-template-columns: repeat(auto-fill, minmax(14em, 1fr)); gap: 4px 12px; }
+.footnote { color: var(--muted); font-size: 0.9rem; }
