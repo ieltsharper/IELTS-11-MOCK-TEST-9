@@ -137,11 +137,13 @@
     var SECTION = body.getAttribute('data-section');
     var TOTAL = parseInt(body.getAttribute('data-total'), 10) || 40;
     var name = storedName();
-    if (!name || (SECTION === 'reading' && !done(name, 'listening'))) { location.replace('index.html'); return; }
+    /* ?review=<id>: the teacher looking at a student's work. Nothing is saved and no clock runs. */
+    var REVIEW = (/[?&]review=([a-z0-9]+)/.exec(location.search) || [])[1] || '';
+    if (!REVIEW && (!name || (SECTION === 'reading' && !done(name, 'listening')))) { location.replace('index.html'); return; }
     var KEY = stateKey(SECTION, name);
 
-    var st = readState(SECTION, name) || { started: false, answers: {}, leaves: 0, away: 0, reloads: 0, submitted: false };
-    function save() { lsSet(KEY, JSON.stringify(st)); }
+    var st = (!REVIEW && readState(SECTION, name)) || { started: false, answers: {}, leaves: 0, away: 0, reloads: 0, submitted: false };
+    function save() { if (!REVIEW) lsSet(KEY, JSON.stringify(st)); }
 
     var gate = $('#gate'), gateTitle = $('#gate-title'), gateStart = $('#gate-start'), gateBack = $('#gate-back');
     var modal = $('#modal'), submitBtn = $('#submit-btn'), timerEl = $('#timer'), qpane = $('#qpane');
@@ -238,11 +240,11 @@
       window.scrollTo(0, 0);
     }
     $$('.part-tab').forEach(function (t) {
-      t.addEventListener('click', function () { if (active) showPart(parseInt(t.getAttribute('data-part'), 10)); });
+      t.addEventListener('click', function () { if (active || REVIEW) showPart(parseInt(t.getAttribute('data-part'), 10)); });
     });
     $$('.nav-btn').forEach(function (b) {
       b.addEventListener('click', function () {
-        if (!active) return;
+        if (!active && !REVIEW) return;
         var n = b.getAttribute('data-nav'), item = document.getElementById('item-q' + n);
         if (!item) return;
         var part = item.closest('.part');
@@ -332,7 +334,7 @@
     window.addEventListener('beforeunload', function (e) {
       if (active && !submitting) { e.preventDefault(); e.returnValue = ''; return ''; }
     });
-    try {
+    if (!REVIEW) try {
       history.pushState({ t: 1 }, '', location.href);
       window.addEventListener('popstate', function () { try { history.pushState({ t: 1 }, '', location.href); } catch (e) { /* ignore */ } });
     } catch (e) { /* ignore */ }
@@ -404,9 +406,11 @@
     function send() {
       var tok = token();
       showModal('Sending your answers…', 'Please wait. Do not close this page.', []);
-      fetch(API_URL, {
+      tracker.then(function () {
+        return fetch(API_URL, {
         method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, redirect: 'follow', credentials: 'omit',
-        body: JSON.stringify({ action: 'mocktest.submit', token: tok, payload: payload(st.auto) })
+        body: JSON.stringify({ action: 'mocktest.submit', token: tok, payload: withWork(payload(st.auto)) })
+      });
       }).then(function (r) { return r.json(); }).then(function (env) {
         if (env.ok || (env.error && env.error.code === 'conflict')) {
           st.submitted = true; st.pending = false; save();
@@ -515,6 +519,33 @@
       history.pushState({ t: 1 }, '', location.href);
       if (SECTION === 'reading') { showPart(1); startReadingTimer(); } else { showPart(1); startListening(resume); }
       if (document.hidden || !document.hasFocus()) goAway();
+    }
+
+    /* ---- how the work was done (ih-mock.js and ih-track.js from the portal), for the teacher ---- */
+    function withWork(p) {
+      try { if (window.IHTrack) p.work = JSON.stringify(window.IHTrack.collect()); } catch (e) { /* the answers go without it */ }
+      return p;
+    }
+    var tracker = new Promise(function (ready) {
+      window.IHMock = {
+        review: REVIEW, api: API_URL, token: token, total: TOTAL, ready: ready,
+        name: function () { return name; },
+        answers: function () { return st.answers; },
+        active: function () { return active; },
+        playing: function () { var a = document.getElementById('aud'); return !!a && !a.paused; },
+        show: function (values) { st.answers = values; gate.hidden = true; body.classList.remove('locked'); showPart(1); restore(); }
+      };
+      var s = document.createElement('script');
+      s.src = '/portal/ih-mock.js';
+      s.onerror = ready;
+      document.head.appendChild(s);
+      setTimeout(ready, 5000);
+    });
+    if (REVIEW) {
+      $('#gate-who').textContent = 'Đang tải bài làm…';
+      gateStart.hidden = true;
+      gateBack.hidden = true;
+      return;
     }
 
     // Finished or half-sent: no new attempt on this device.
