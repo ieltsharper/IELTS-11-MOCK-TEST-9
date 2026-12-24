@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-TITLE = "IELTS 11 | MOCK TEST 9"
+TITLE = "MOCK TEST 9"
 TOTAL = 40
 CSP = ("default-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; "
        "script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; object-src 'none'; "

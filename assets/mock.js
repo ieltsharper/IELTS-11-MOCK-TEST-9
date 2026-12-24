@@ -1,4 +1,4 @@
-/* IELTS 11 | MOCK TEST 9: test mode (Listening and Reading here, then Writing in the Harper portal).
+/* MOCK TEST 9: test mode (Listening and Reading here, then Writing in the Harper portal).
  * Home page: name gate. Test pages, in this order: Listening (audio plays once, no pause), then Reading (60-minute
  * timer), both in full screen. After Reading: a break of 2 minutes at most, then the page goes to the Writing test.
  * The answer key is not on this site: the answers are sent to the portal, which marks them.
